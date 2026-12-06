@@ -4,7 +4,7 @@ Die-hard baseball fan
 Baseball questions, answers in equations  
 Especially curious about pitching stats
 
-<!-- Add Blog, X, and Website links here when available. -->
+<! [Blog(KR)](https://blog.naver.com/lgtwinstwin)-->
 
 ![Strike zone showing Heart, Shadow, Chase, and Waste](./assets/strike-zone.svg)
 
