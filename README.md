@@ -9,8 +9,3 @@ Especially curious about pitching stats
 [![Strike zone showing Heart, Shadow, Chase, and Waste](./assets/strike-zone.svg)](https://wiitytily0529.github.io/WIITYTILY0529/strike-zone.html)
 
 [Open the interactive strike zone](https://wiitytily0529.github.io/WIITYTILY0529/strike-zone.html)
-
-- [arm_angle_logistic_regression](https://github.com/WIITYTILY0529/arm_angle_logistic_regression)
-- [RE24_run_environment_runner_speed](https://github.com/WIITYTILY0529/RE24_run_environment_runner_speed)
-- [wOBA_steal](https://github.com/WIITYTILY0529/wOBA_steal)
-- [SnellScore](https://github.com/WIITYTILY0529/SnellScore)
