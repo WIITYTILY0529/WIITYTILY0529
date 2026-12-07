@@ -9,7 +9,7 @@ Especially love pitching
 <!-- STRIKE_ZONE_START -->
 ## My research strike zone
 
-Below is my research strike zone, [Click to embiggen](https://wiitytily0529.github.io/WIITYTILY0529/strike-zone.html)
+Below is my research strike zone, ([Click to embiggen](https://wiitytily0529.github.io/WIITYTILY0529/strike-zone.html))
 
 [![Strike zone showing Baseball, Pitcher, Batter, and Else](./assets/strike-zone.svg)](https://wiitytily0529.github.io/WIITYTILY0529/strike-zone.html)
 
