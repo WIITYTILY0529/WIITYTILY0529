@@ -33,5 +33,12 @@
     "y": 83.38835516739447,
     "period": "Jan 2026 - Feb 2026",
     "result": "Ball"
+  },
+  {
+    "name": "vaa_swing_tilt",
+    "x": 76.85512380007793,
+    "y": 277.67307132459973,
+    "period": "Jul 2026 - Jul 2026",
+    "result": "Foul"
   }
 ]
