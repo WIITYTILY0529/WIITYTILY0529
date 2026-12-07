@@ -34,40 +34,40 @@
 <path d="M420 116h314" stroke="#bdb3a6"/>
 <text x="430" y="76" font-size="13" font-family="monospace">#01</text>
 <text x="470" y="76" font-size="13" font-weight="600">arm_angle_logistic_regression</text>
-<text x="470" y="93" font-size="12" font-family="monospace">Period not set</text>
-<text x="470" y="109" font-size="12" fill="#792e34">Result not set</text>
+<text x="470" y="93" font-size="12" font-family="monospace">Oct 2025 - Nov 2025</text>
+<text x="470" y="109" font-size="12" fill="#792e34">Strike</text>
 </g>
 <g id="project-2" class="project-row">
 <rect x="420" y="118" width="314" height="59" fill="transparent"/>
 <path d="M420 177h314" stroke="#bdb3a6"/>
 <text x="430" y="137" font-size="13" font-family="monospace">#02</text>
 <text x="470" y="137" font-size="13" font-weight="600" textLength="246" lengthAdjust="spacingAndGlyphs">RE24_run_environment_runner_speed</text>
-<text x="470" y="154" font-size="12" font-family="monospace">Period not set</text>
-<text x="470" y="170" font-size="12" fill="#792e34">Result not set</text>
+<text x="470" y="154" font-size="12" font-family="monospace">Nov 2026 - Nov 2025</text>
+<text x="470" y="170" font-size="12" fill="#792e34">Strike</text>
 </g>
 <g id="project-3" class="project-row">
 <rect x="420" y="179" width="314" height="59" fill="transparent"/>
 <path d="M420 238h314" stroke="#bdb3a6"/>
 <text x="430" y="198" font-size="13" font-family="monospace">#03</text>
 <text x="470" y="198" font-size="13" font-weight="600">wOBA_steal</text>
-<text x="470" y="215" font-size="12" font-family="monospace">Period not set</text>
-<text x="470" y="231" font-size="12" fill="#792e34">Result not set</text>
+<text x="470" y="215" font-size="12" font-family="monospace">Jan 2026</text>
+<text x="470" y="231" font-size="12" fill="#792e34">Ball</text>
 </g>
 <g id="project-4" class="project-row">
 <rect x="420" y="240" width="314" height="59" fill="transparent"/>
 <path d="M420 299h314" stroke="#bdb3a6"/>
 <text x="430" y="259" font-size="13" font-family="monospace">#04</text>
 <text x="470" y="259" font-size="13" font-weight="600">SnellScore</text>
-<text x="470" y="276" font-size="12" font-family="monospace">Period not set</text>
-<text x="470" y="292" font-size="12" fill="#792e34">Result not set</text>
+<text x="470" y="276" font-size="12" font-family="monospace">Feb 2025</text>
+<text x="470" y="292" font-size="12" fill="#792e34">Ball</text>
 </g>
 <g id="project-5" class="project-row">
 <rect x="420" y="301" width="314" height="59" fill="transparent"/>
 <path d="M420 360h314" stroke="#bdb3a6"/>
 <text x="430" y="320" font-size="13" font-family="monospace">#05</text>
 <text x="470" y="320" font-size="13" font-weight="600">xgboost_hr</text>
-<text x="470" y="337" font-size="12" font-family="monospace">Period not set</text>
-<text x="470" y="353" font-size="12" fill="#792e34">Result not set</text>
+<text x="470" y="337" font-size="12" font-family="monospace">Jan 2026 - Feb 2026</text>
+<text x="470" y="353" font-size="12" fill="#792e34">Ball</text>
 </g>
 </g>
 

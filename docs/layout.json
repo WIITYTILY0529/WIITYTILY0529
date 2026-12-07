@@ -2,26 +2,36 @@
   {
     "name": "arm_angle_logistic_regression",
     "x": 112.78169113403578,
-    "y": 246.524155810172
+    "y": 246.524155810172,
+    "period": "Oct 2025 - Nov 2025 ",
+    "result": "Strike"
   },
   {
     "name": "RE24_run_environment_runner_speed",
     "x": 174.85701426307332,
-    "y": 203.04913965778954
+    "y": 203.04913965778954,
+    "period": "Nov 2026 - Nov 2025",
+    "result": "Strike"
   },
   {
     "name": "wOBA_steal",
     "x": 235.59605244400765,
-    "y": 181.18957611961144
+    "y": 181.18957611961144,
+    "period": "Jan 2026",
+    "result": "Ball"
   },
   {
     "name": "SnellScore",
     "x": 206.10729434085007,
-    "y": 256.81659937148356
+    "y": 256.81659937148356,
+    "period": "Feb 2025",
+    "result": "Ball"
   },
   {
     "name": "xgboost_hr",
     "x": 74.97803832666219,
-    "y": 83.38835516739447
+    "y": 83.38835516739447,
+    "period": "Jan 2026 - Feb 2026",
+    "result": "Ball"
   }
 ]
