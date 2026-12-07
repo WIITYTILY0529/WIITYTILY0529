@@ -2,6 +2,7 @@
 
 Die-hard Baseball fan  
 Baseball through the numbers
+
 Lifelong pursuit of seeing the game objectively
 
 On a baseball journey : 🇰🇷, 🇺🇸 , 🇩🇴, 🇵🇷, 🇹🇼
