@@ -3,7 +3,9 @@
 Die-hard Baseball fan  
 Baseball through numbers  
 A lifelong pursuit of seeing the game objectively  
-On a baseball journey 🇰🇷 🇺🇸 🇩🇴 🇵🇷 🇹🇼
+
+On a baseball journey 🇰🇷 🇺🇸 🇩🇴 🇵🇷 🇹🇼  
+
 Especially love pitching.
 
 [LinkedIn](https://www.linkedin.com/in/%EB%AF%BC%EC%84%9D-%EC%B5%9C-329111394/), [LinkTree](https://linktr.ee/wiitytily)
