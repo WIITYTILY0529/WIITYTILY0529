@@ -1,5 +1,7 @@
 # WIITYTILY0529
 
+## About me 
+
 Die-hard Baseball fan  
 Baseball through numbers  
 A lifelong pursuit of seeing the game objectively  
