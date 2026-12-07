@@ -15,6 +15,6 @@ Especially love pitching.
 
 Below is my researches (click to embiggen).
 
-[![Strike zone showing Baseball, Pitcher, Batter, and Else](https://github.com/WIITYTILY0529/WIITYTILY0529/raw/refs/heads/main/assets/strike-zone.svg)](https://wiitytily0529.github.io/WIITYTILY0529/strike-zone.html)
+[![Strike zone showing Baseball, Pitcher, Batter, and Else](https://github.com/WIITYTILY0529/WIITYTILY0529/raw/refs/heads/main/assets/strike-zone-45758f4d4080.svg)](https://wiitytily0529.github.io/WIITYTILY0529/strike-zone.html)
 
 <!-- STRIKE_ZONE_END -->
