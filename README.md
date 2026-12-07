@@ -13,6 +13,7 @@ Especially love pitching.
 [LinkedIn](https://www.linkedin.com/in/%EB%AF%BC%EC%84%9D-%EC%B5%9C-329111394/), [LinkTree](https://linktr.ee/wiitytily)
 
 <!-- STRIKE_ZONE_START -->
+
 ## Research 
 
 Below is my researches (click to embiggen).
