@@ -1,0 +1,67 @@
+# Publishes the strike zone from an issue opened by the strike-zone editor.
+# Only issues opened by the repository owner publish; GitHub sets the issue author
+# from the signed-in account, so it cannot be set from the issue text.
+name: Publish strike zone
+
+on:
+  issues:
+    types: [opened]
+
+concurrency:
+  group: publish-strike-zone
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  publish:
+    if: github.event.issue.title == 'Publish strike zone layout' && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+      pages: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render files from the issue
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/strike_zone/publish_from_issue.mjs
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets docs/strike-zone.html docs/layout.json
+          git commit -m "Publish strike zone layout (#$ISSUE_NUMBER)"
+          git push
+          echo "SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+
+      - name: Close the issue
+        run: gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --comment "Published in $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$SHA"
+
+      # Pushes made with the workflow token may not start a Pages build on their own.
+      - name: Request a GitHub Pages build
+        continue-on-error: true
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+
+      - name: Report a failure
+        if: failure()
+        run: gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body "Publishing failed. See $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+
+  reject:
+    if: github.event.issue.title == 'Publish strike zone layout' && github.event.issue.user.login != github.repository_owner
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - name: Close the issue
+        run: gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --reason "not planned" --comment "Only the repository owner can publish the strike zone."
