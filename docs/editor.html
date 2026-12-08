@@ -91,7 +91,7 @@ Error generating stack: `+a.message+`
  * This source code is licensed under the MIT license found in the
  * LICENSE file in the root directory of this source tree.
  */var Gv=Symbol.for("react.transitional.element"),Xv=Symbol.for("react.fragment");function Ud(l,t,a){var u=null;if(a!==void 0&&(u=""+a),t.key!==void 0&&(u=""+t.key),"key"in t){a={};for(var e in t)e!=="key"&&(a[e]=t[e])}else a=t;return t=a.ref,{$$typeof:Gv,type:l,key:u,ref:t!==void 0?t:null,props:a}}Fn.Fragment=Xv;Fn.jsx=Ud;Fn.jsxs=Ud});var Gf=$l((Fv,Rd)=>{"use strict";Rd.exports=xd()});var rl=Se(Te()),Bd=Se(zd());var ou="WIITYTILY0529",Bf=ou+"/"+ou,Md="https://api.github.com/repos/"+Bf,Yv=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 403" width="414" height="403" role="img" aria-label="Baseball, Pitcher, Batter, and Else strike zones with four numbered project balls">
-<rect x=".5" y=".5" width="413" height="402" fill="#e5dfd5" stroke="#9e9890"/>
+<rect x=".5" y=".5" width="413" height="402" fill="#eef5fc" stroke="#9e9890"/>
 <g stroke-width="1">
   <rect x="14" y="14" width="268" height="336" fill="#e9e9e9" stroke="#a8a39b"/>
   <rect x="46" y="54" width="202" height="253" fill="#ebe5ab" stroke="#a8a39b"/>
@@ -113,32 +113,33 @@ Error generating stack: `+a.message+`
   <text x="300" y="239">Else</text>
 </g>
 </svg>`,Od="https://github.com/settings/personal-access-tokens/new",Yf=["Strike","Ball","In play","Foul","Swing and a miss"],qf=l=>l==="Swing and a miss"?"Swinging Strike":l;async function _d(){let l=await fetch(Md+"/contents/docs/layout.json",{headers:{Accept:"application/vnd.github.raw+json"},credentials:"omit",cache:"no-store"});if(!l.ok)throw new Error("Could not read the published layout.");let t=await l.json();if(!Array.isArray(t)||t.some(a=>!/^[A-Za-z0-9_.-]+$/.test(a?.name??"")||!Number.isFinite(a.x)||!Number.isFinite(a.y)))throw new Error("Invalid published layout.");return t}function qv(l,t,a){let u=l.map(r=>"https://github.com/"+ou+"/"+encodeURIComponent(r.name)),e="My research strike zone",n="assets/strike-zone-"+a+".svg",c="https://github.com/"+Bf+"/raw/refs/heads/main/"+n,i=/(!\[[^\]\r\n]*\]\()(?:\.\/)?(?:https:\/\/github\.com\/WIITYTILY0529\/WIITYTILY0529\/raw\/(?:refs\/heads\/)?main\/)?assets\/strike-zone(?:-[a-z0-9-]+)?\.svg(?=\))/i;if(!i.test(t))throw new Error("Could not find the strike-zone image in README.md.");let f=t.replace(i,(r,m)=>m+c),o=`<!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>`+e+"</title><style>html{background-color:#e9ddc0;background-image:repeating-linear-gradient(0deg,transparent 0 27px,#5d718021 27px 28px),repeating-linear-gradient(90deg,transparent 0 27px,#5d718019 27px 28px),radial-gradient(ellipse at 45% 0%,#fbf2da 0%,transparent 70%);background-attachment:fixed}body{color:#30251d;background:#faf3e3 repeating-linear-gradient(0deg,transparent 0 31px,#6d7a7f14 31px 32px);font:16px/1.5 Georgia,serif;max-width:610px;width:calc(100% - 24px);box-sizing:border-box;margin:clamp(12px,5vw,42px) auto;padding:clamp(12px,3vw,24px);border:1px solid #b5a58a;border-top:4px solid #792e34;box-shadow:0 4px 17px #43281e26}svg{display:block;width:100%;height:auto}a{color:#792e34}li{overflow-wrap:anywhere}svg a:hover text,svg a:focus text{font-weight:900}</style><style>body{max-width:810px}.scorebook{overflow-x:auto}.scorebook-board{display:grid;grid-template-columns:minmax(0,414fr) minmax(0,332fr);min-width:680px;align-items:start}.pitch-log-scroll{aspect-ratio:332/403;overflow-y:auto;scrollbar-width:none}</style><h1>"+e+'</h1><div class="scorebook">'+$n(l,!0,c)+'</div><ol aria-label="Projects">'+l.map((r,m)=>'<li><a href="'+u[m]+'">'+r.name+"</a></li>").join("")+`</ol></html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>`+e+"</title><style>html{background:#fff}body{color:#222;background:#fff;font:16px/1.45 Georgia,serif;max-width:810px;width:calc(100% - 24px);box-sizing:border-box;margin:clamp(12px,5vw,42px) auto;padding:clamp(12px,3vw,24px)}h1{font:600 clamp(1.45rem,4vw,2.1rem)/1.2 Georgia,serif;color:#092C5C;margin:0 0 16px}svg{display:block;width:100%;height:auto}a{color:#092C5C}li{overflow-wrap:anywhere}svg a:hover text,svg a:focus text{font-weight:900}</style><style>body{max-width:810px}.scorebook{overflow-x:auto}.scorebook-board{display:grid;grid-template-columns:minmax(0,414fr) minmax(0,332fr);min-width:680px;align-items:start}.pitch-log-scroll{aspect-ratio:332/403;overflow-y:auto;scrollbar-width:none}</style><h1>"+e+'</h1><div class="scorebook">'+$n(l,!0,c)+'</div><ol aria-label="Projects">'+l.map((r,m)=>'<li><a href="'+u[m]+'">'+r.name+"</a></li>").join("")+`</ol></html>
 `;return{"README.md":f,[n]:$n(l,!1)+`
 `,"docs/strike-zone.html":o,"docs/layout.json":JSON.stringify(l,null,2)+`
 `}}function Wn(l){return String(l).replace(/[&<>"']/g,t=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"})[t])}function $n(l,t,a){let u=t?l:l.slice(0,5),e=Math.max(403,65+u.length*61),n=l.map((f,o)=>{let r=f.x.toFixed(2),m=f.y.toFixed(2),h=o+1,v=Wn(f.name),z=`<circle cx="${r}" cy="${m}" r="7.5" fill="#37332d"/><text x="${r}" y="${m}" fill="#fff9ed" font-size="10" font-family="system-ui, sans-serif" font-weight="600" text-anchor="middle" dominant-baseline="central">${h}</text>`;return t?`<a href="https://github.com/${ou}/${encodeURIComponent(f.name)}" aria-label="Open project ${h}: ${v}"><circle cx="${r}" cy="${m}" r="15" fill="transparent"/>${a?"":z}</a>`:"<g>"+z+"</g>"}).join(`
 `),c=u.map((f,o)=>{let r=o+1,m=57+o*61,h=Wn(f.name),v=Wn(f.period?.trim()||"Period not set"),z=Yf.includes(f.result)?qf(f.result):"Result not set",M=`<text x="470" y="${m+19}" font-size="13" font-weight="600"${f.name.length>32?' textLength="246" lengthAdjust="spacingAndGlyphs"':""}>${h}</text>`,x="https://github.com/"+ou+"/"+encodeURIComponent(f.name);if(a&&o<5)return`<g id="project-${r}" class="project-row shared-row"><rect x="420" y="${m}" width="314" height="59" fill="transparent"/><a href="${x}" aria-label="${h}"><rect x="467" y="${m+4}" width="250" height="18" fill="transparent"/></a></g>`;let d=t?`<a href="${x}">${M}</a>`:M;return`<g id="project-${r}" class="project-row">
-<rect x="420" y="${m}" width="314" height="59" fill="transparent"/>
+<rect x="420" y="${m}" width="314" height="59" fill="#d8e8f8"/>
 <path d="M420 ${m+59}h314" stroke="#bdb3a6"/>
 <text x="430" y="${m+19}" font-size="13" font-family="monospace">#${String(r).padStart(2,"0")}</text>
 ${d}
 <text x="470" y="${m+36}" font-size="12" font-family="monospace">${v}</text>
 <text x="470" y="${m+52}" font-size="12" fill="#792e34">${z}</text>
 </g>`}).join(`
-`);if(a){let f=l.length>5?`<rect x="415" y="362" width="330" height="${e-363}" fill="#e5dfd5"/><path d="M414 403v${e-420}" stroke="#9e9385"/>`:"",o=`<image href="${Wn(a)}" width="746" height="403"/>`;return`<div class="scorebook-board">
+`);if(a){let f=l.length>5?`<rect x="415" y="362" width="330" height="${e-363}" fill="#e8f0f9"/><path d="M414 403v${e-420}" stroke="#9e9385"/>`:"",o=`<image href="${Wn(a)}" width="746" height="403"/>`;return`<div class="scorebook-board">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 403" width="414" height="403" role="group" aria-label="Strike zone">
 ${o}
 ${n}
 </svg>
 <div class="pitch-log-scroll" role="region" aria-label="Scrollable pitch log" tabindex="0">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="414 0 332 ${e}" width="332" height="${e}" role="group" aria-label="Project records">
-<rect x="414" y=".5" width="331" height="${e-1}" fill="#e5dfd5" stroke="#9e9890"/>
+<rect x="414" y=".5" width="331" height="${e-1}" fill="#e8f0f9" stroke="#9e9890"/>
 ${o}
 ${f}
 <g font-family="system-ui, sans-serif" fill="#30251d">${c}</g>
 </svg>
 </div>
 </div>`}return Yv.replace('viewBox="0 0 414 403"',`viewBox="0 0 746 ${e}"`).replace('width="414" height="403"',`width="746" height="${e}"`).replace('width="413" height="402"',`width="745" height="${e-1}"`).replace('role="img"',t?'role="group"':'role="img"').replace(/aria-label="[^"]+"/,'aria-label="Strike zone and project records"').replace("</svg>",`${n}
+<rect x="414" y="1" width="331" height="${e-2}" fill="#e8f0f9"/>
 <path d="M414 17v${e-34}" stroke="#9e9385"/>
 <g font-family="system-ui, sans-serif" fill="#30251d" aria-label="Project records">
 <text x="430" y="39" font-family="Georgia, serif" font-weight="600" font-size="19">Pitch log</text>
