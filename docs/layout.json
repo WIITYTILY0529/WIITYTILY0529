@@ -40,5 +40,12 @@
     "y": 279.55021834061137,
     "period": "Jul 2026 - Jul 2026",
     "result": "In play"
+  },
+  {
+    "name": "constant_hit",
+    "x": 64.65406822287557,
+    "y": 177.2457059679767,
+    "period": "Jul 2026 - Jul 2026",
+    "result": "Swing and a miss"
   }
 ]
