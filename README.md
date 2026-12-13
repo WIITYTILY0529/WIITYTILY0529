@@ -3,8 +3,7 @@
 ## About me 
 
 Die-hard Baseball fan  
-Baseball through numbers  
-A lifelong pursuit of seeing the game objectively  
+A lifelong pursuit of understanding the game objectively  
 
 On a baseball journey 🇰🇷 🇺🇸 🇩🇴 🇵🇷 🇹🇼  
 
